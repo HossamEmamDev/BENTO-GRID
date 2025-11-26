@@ -1,0 +1,142 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body {
+    font-family: 'DM Sans', 'Inter', 'Open Sans', sans-serif;
+    line-height: 1.2;
+}
+ :root{
+    --purble-100:hsl(254, 88%, 90%);
+    --purble-500:hsl(256, 67%, 59%);
+    --yellow-100:hsl(31, 66%, 93%);
+    --yellow-500: hsl(39, 100%, 71%);
+    --white: hsl(0, 0%, 100%);
+    --Black: hsl(0, 0%, 7%);
+
+}
+.container{
+    margin: auto;
+    padding: 20px;
+    display: grid;
+    /* grid-template-areas: "righta middlea middlea lefta" 
+                         "righta middlea middlea lefta"
+                         "rightb middleb middleb lefta"
+                         "rightb middleb middleb mid"; */
+    grid-template-columns: repeat(10,minmax(90px,auto));
+    grid-template-rows: repeat(10,minmax(10px,auto));
+    gap: 20px;  
+    height: 100vvh;
+
+}
+p{
+    font-size: 18px;;
+}
+div{
+     display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+    gap: 5px;
+    padding:20px;
+    text-align: center;
+    border-radius: 10px;
+    box-shadow: 0 10px 15px rgba(0,0,0,0.1);
+}
+.righta{
+    grid-area: 1/1/6/3;
+    background-color: var(--purble-100);
+}
+h1{
+    font-size: 2.2rem;
+    font-weight: 500;
+    color: var(--Black);
+    text-align: left;
+}
+.rightb{
+    background-color: var(--yellow-500);
+    grid-area: 6/1/11/3;
+}
+.middlea{
+    background-color: var(--purble-500);
+    grid-area: 1/3/5/9;
+    
+}
+.middlea h1{
+    color: var(--white);
+    font-size: 2.5rem;
+    align-self: center;
+}
+.middlea img{
+    width: 40%;
+    align-self: center;
+}
+.middleb{
+    background-color: white;
+    grid-area:5/3/8/6;
+        position: relative;
+    overflow: hidden;
+    justify-content: flex-end;
+}
+.middleb img{
+    position: absolute;
+    width: 127%;
+    top: 52px;
+    left: 24px;
+}
+.middlec{
+    background-color:white;
+    grid-area:8/3/11/6;
+}
+.middlec img{
+    width: 75%;
+    align-self: center;
+}
+.middlec h1{
+    color: var(--Black);
+    font-size: 4rem;
+    align-self: center;
+}
+.middled{
+    background-color: var(--yellow-500);
+    grid-area:5/6/8/9;
+    position: relative;
+    overflow: hidden;
+    justify-content: flex-start;
+    min-height: 342px;;
+    
+}
+.middled img{
+    position: absolute;
+    width: 80%;
+    bottom: -88px;
+    right: 25px;}
+.middlee{
+    background-color: var(--purble-500);
+    flex-direction: row;
+    grid-area: 8/6/11/11;
+    overflow: hidden;
+    justify-content: space-around;
+}
+.middlee img{
+    width: 45%;
+    align-self: center;}
+.middlee h1{
+    color: var(--white);
+    font-size: 2.1rem;
+    align-self: center;}
+.lefta{
+    background-color: var(--purble-100);
+    grid-area: 1/9/8/11;
+    position: relative;
+    overflow: hidden;
+    justify-content: space-between;
+}
+.lefta img{
+        position: absolute;
+    width: 254px;
+    height: 257px;
+    /* bottom: 50%; */
+    top: 28%;
+    right: -33px;
+}
